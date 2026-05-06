@@ -8,6 +8,7 @@ Este projeto utiliza perfis especializados (`docs/perfis/`) para garantir que a 
 - **Arquitetura/Design:** `@docs/perfis/perfil-arquiteto.md`
 - **Implementação no cliente (UI, web, mobile web):** `@docs/perfis/perfil-engenheiro-front.md`
 - **Implementação no servidor (APIs, jobs, dados, integrações):** `@docs/perfis/perfil-engenheiro-back.md`
+- **Revisão de PR/MR, QA técnico, cobertura e textos (pt-BR / EN):** `@docs/perfis/perfil-engenheiro-qualidade.md`
 
 A stack específica (React, Vue, Spring, Node, etc.) fica no `README.md` ou no handbook do produto; os perfis descrevem **papel e princípios**, não um runtime único.
 
